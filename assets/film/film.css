@@ -1,0 +1,21 @@
+#tanitim-filmi {
+  scroll-margin-top: 5.5rem;
+}
+
+#film-baslik { margin: .35em 0; }
+#tanitim-filmi video {
+  display: block;
+  width: min(100%, 64rem);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-inline: auto;
+  background: #171816;
+  object-fit: contain;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  #header .header-shell { gap: 12px; }
+  #mainNav { gap: 12px; }
+  #mainNav > a { white-space: nowrap; }
+  #header .brand img { max-width: 115px; }
+}
